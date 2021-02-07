@@ -10,7 +10,7 @@
 
 ​	为了解决上述问题，因此提出了交叉验证的方法。其思想就是能够在同一份模型数据中，每次都按比例抽取训练集和测试集，直到所有数据都被参与到模型中，做到充分使用数据的目的。其划分思想主要如下图：来源于sklearn。
 
-![../_images/grid_search_cross_validation.png](https://scikit-learn.org/stable/_images/grid_search_cross_validation.png)
+![交叉验证流程图](picutre/交叉验证流程图.svg)
 
 ## 交叉验证流程
 
