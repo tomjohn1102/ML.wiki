@@ -16,7 +16,7 @@
 
 ## 交叉验证流程
 
-![未命名文件](/Users/m/Downloads/未命名文件.svg)
+![](未命名文件.svg)
 
 ## 代码(Python)
 
