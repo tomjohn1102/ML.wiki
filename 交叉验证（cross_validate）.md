@@ -13,8 +13,7 @@
 ![../_images/grid_search_cross_validation.png](https://scikit-learn.org/stable/_images/grid_search_cross_validation.png)
 
 ## 交叉验证流程
-
-https://github.com/tomjohn1102/ML/blob/main/picutre/%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81%E6%B5%81%E7%A8%8B%E5%9B%BE.svg
+![交叉验证流程图](https://github.com/tomjohn1102/ML/blob/main/picutre/%E4%BA%A4%E5%8F%89%E9%AA%8C%E8%AF%81%E6%B5%81%E7%A8%8B%E5%9B%BE.svg)
 
 ## 代码(Python)
 
